@@ -7,7 +7,7 @@ The project allows for changing the levels (mazes) that the algorithm must navig
 
 ### Installation:
 #### If you simply want to see the algorithm in action using a pre-defined maze:
-- Download the .zip file from the latest release.
+- Download the .zip file from the [Latest Release](https://github.com/aerewjk/Depth-First-Search-algorithm-test-presentation/releases/tag/v1.0.0).
 - Run the .exe file.
 
 #### If you want to define your own maze, set a target destination, or use this algorithm for your own purposes:
@@ -15,7 +15,7 @@ Run the following command in your cmd within your desired directory:
 ```
 git clone https://github.com/aerewjk/Depth-First-Search-algorithm-test-presentation
 ```
-- Open the file ```labyrynth_graph_test/Program.cs``` in any IDE (or even a text editor like Notepad, if necessary).
+- Open the file ```labirynth_graph_test/Program.cs``` in any IDE (or even a text editor like Notepad, if necessary).
 - Locate the matrix shown below; it represents the maze map.
 
     ![alt text](<Снимок экрана 2026-12-12 152619.png>)
@@ -49,7 +49,7 @@ Legend:
 
 ### Установка:
 #### Если вы хотите просто проверить работу алгоритма на уже заданном лабиринте:
-  - Скачать .zip из последнего Releases
+  - Скачать .zip из последнего [Release](https://github.com/aerewjk/Depth-First-Search-algorithm-test-presentation/releases/tag/v1.0.0)
   - Запустить .exe файл
     
 #### Если вы хотите непосредственно задать алгоритму лабиринт, точку-цель, или хотите получить этот алгоритм в свое свободное пользование:
@@ -57,7 +57,7 @@ Legend:
 ```
 git clone https://github.com/aerewjk/Depth-First-Search-algorithm-test-presentation
 ```
-- Откройте файл ```labyrynth_graph_test/Program.cs``` в любой IDE (Или даже в блокноте, если придется)
+- Откройте файл ```labirynth_graph_test/Program.cs``` в любой IDE (Или даже в блокноте, если придется)
 - Найдите эту матрицу. Она представляет собой карту лабиринта.
   
   ![alt text](<Снимок экрана 2026-12-12 152619.png>)
