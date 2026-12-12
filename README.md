@@ -1,10 +1,7 @@
-===================================
+![alt text](images/Анимация.gif)
 
 # En
 ### What is this project?
-
-![alt text](images/Анимация.gif)
-
 This is a basic implementation of the Depth-First Search (DFS) algorithm, written in C# using fundamental tools.
 The project allows for changing the levels (mazes) that the algorithm must navigate, and the code is fully documented. It features an ASCII-style visualization of the maze and the algorithm's progress through it.
 
