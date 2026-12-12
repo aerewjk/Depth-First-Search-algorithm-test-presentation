@@ -48,6 +48,7 @@ git clone https://github.com/aerewjk/Depth-First-Search-algorithm-test-presentat
 ![alt text](image-1.png)
 - Редактируйте startPosition в формате [x, y] для того, чтобы изменить место спавна мыши. Учтите, что отсчет начинается в [0;0]
 ![alt text](image-2.png)
+
 ====================================
 
 ![alt text](image.png)
