@@ -1,4 +1,5 @@
 ﻿using System.ComponentModel;
+using System.Diagnostics;
 using System.Security.Cryptography.X509Certificates;
 
 namespace labinyth_graph_test
@@ -18,9 +19,10 @@ namespace labinyth_graph_test
                 {0, 1, 1, 1, 0, 1, 0, 1, 0},
                 {0, 1, 0, 1, 0, 1, 1, 1, 0},
                 {0, 0, 0, 1, 0, 0, 0, 0, 0},
-            }; // представляет собой крату. Можно добавлять новые объекты, главное, чтобы длина всех строк и высота всех столбцов была между собой равна (т.е. карта должна представлять собой прямоугольник или квадрат
+            }; // представляет собой карту. Можно добавлять новые объекты, главное, чтобы длина всех строк и высота всех столбцов была между собой равна (т.е. карта должна представлять собой прямоугольник или квадрат
                 //0 - свободная клетка, 1 - стена
-            int[] finishPosition = [2, 5]; //Задать координату сыра (отсчет ведется от 0;0)
+            int[] finishPosition = [8, 2]; //Задать координату сыра (отсчет ведется от 0;0)
+            int[] startPosition = [3, 1];
 
             int[] mapsize = GetMapLength(map); //Получение данных о размерах массива
             //Получаем длину и ширину массива
@@ -33,19 +35,27 @@ namespace labinyth_graph_test
             bool isFounded = false; //Флаг, контролирует, найден ли сыр
 
             CopyVisibleMap();
-            ShowVisibleMap(0, 0);
-            Console.WriteLine("Нажмите Enter, чтобы начать поиск цели");
+            ShowVisibleMap(startPosition[0], startPosition[1]);
+            Console.WriteLine("Press Enter to start search >>");
             Console.ReadLine();
-            Explore(0, 0);
+
+            if (map[startPosition[1], startPosition[0]] != 1)
+            {
+                Explore(startPosition[0], startPosition[1]);
+            }
+            else { Console.WriteLine("Mouse cant start in the wall"); }
+
+                Console.ReadLine();
 
             void Explore(int x, int y)
             {
                 visited[y, x] = true;
                 Console.Clear();
                 ShowVisibleMap(x, y);
-                Thread.Sleep(500);
-                if (x == finishPosition[0] && y == finishPosition[1]) { Console.WriteLine("Я нашел сыр!"); isFounded = true;  return; } //Если находит сыр, то останавливает проход по лабиринту
+                if (x == finishPosition[0] && y == finishPosition[1]) { Console.WriteLine("Cheese has been founded!"); isFounded = true; return; } //Если находит сыр, то останавливает проход по лабиринту
 
+                Thread.Sleep(500);
+                
                 if (x >= 0 && x <= xSize-1 && y-1 >= 0 && y-1 <= ySize-1 && !isFounded)//ВВЕРХ
                 {
                     if (!visited[y-1, x])
@@ -111,7 +121,7 @@ namespace labinyth_graph_test
             {
                 
 
-                Console.WriteLine(" Карта "); //Вывод карты посещенных клеток
+                Console.WriteLine(" Map "); //Вывод карты посещенных клеток
                 for (int i = 0; i < visited.GetLength(0); i++)
                 {
                     for (int j = 0; j < visited.GetLength(1); j++)
