@@ -27,9 +27,7 @@ git clone https://github.com/aerewjk/Depth-First-Search-algorithm-test-presentat
   
     ![alt text](images/image-2.png)
 
-====================================
-
-The included test maze.
+### The included test maze.
 
 ![alt text](images/image.png)
 
@@ -41,10 +39,6 @@ Legend:
 ```
 
 ====================================
-
-
-
-![alt text](images/Анимация.gif)
 
 # Ru
 ### Что это за проект?
@@ -73,9 +67,7 @@ git clone https://github.com/aerewjk/Depth-First-Search-algorithm-test-presentat
   
   ![alt text](images/image-2.png)
 
-====================================
-
-Тестовый лабиринт, идущий в комплекте.
+### Тестовый лабиринт, идущий в комплекте.
 
 ![alt text](images/image.png)
 
