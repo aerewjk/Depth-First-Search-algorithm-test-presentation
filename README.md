@@ -30,7 +30,6 @@ git clone https://github.com/aerewjk/Depth-First-Search-algorithm-test-presentat
 ====================================
 
 The included test maze.
->>>>>>> 8a5ef02b8e4e93c3bd0e0f75b7f1f6bf2c8fcfe1
 
 ![alt text](images/image.png)
 
@@ -42,6 +41,8 @@ Legend:
 ```
 
 ====================================
+
+
 
 ![alt text](images/Анимация.gif)
 
