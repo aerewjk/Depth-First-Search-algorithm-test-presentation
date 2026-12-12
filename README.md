@@ -11,7 +11,7 @@ The project allows for changing the levels (mazes) that the algorithm must navig
 - Run the .exe file.
 
 #### If you want to define your own maze, set a target destination, or use this algorithm for your own purposes:
-Run the following command in your command prompt (cmd) within your desired directory:
+Run the following command in your cmd within your desired directory:
 ```
 git clone https://github.com/aerewjk/Depth-First-Search-algorithm-test-presentation
 ```
@@ -19,14 +19,18 @@ git clone https://github.com/aerewjk/Depth-First-Search-algorithm-test-presentat
 - Locate the matrix shown below; it represents the maze map.
 
 ![alt text](<Снимок экрана 2026-12-12 152619.png>)
-- Modify the maze map. Want more space? Simply add more empty cells! The map can be of any length or width (as long as the matrix remains a square or a rectangle—meaning all rows must have the same length, and all columns must have the same height). Use ```0``` for an empty cell and ```1``` for a wall.
+- Modify the maze map. Want more space? Simply add more empty cells! The map can be of any length or width (as long as the matrix remains a square or a rectangle - meaning all rows must have the same length, and all columns must have the same height). Use ```0``` for an empty cell and ```1``` for a wall.
 - Edit the ```finishPosition``` coordinates (in [x, y] format) to change the location of the "cheese" (the target). Note that the coordinate system begins at [0, 0]. (P.S. If you set the cheese spawn location outside the map, the mouse will traverse every reachable cell in the maze before stopping, having realized there is nothing to find. This is a hidden mode of the algorithm that simply forces the mouse to visit every accessible cell—it might come in handy!)
+  
 ![alt text](image-1.png)
 - Edit ```startPosition``` using the format [x, y] to change the mouse's spawn location. Remember that the coordinate system begins at [0, 0].
+  
 ![alt text](image-2.png)
 
 ====================================
+
 The included test maze.
+
 ![alt text](image.png)
 
 Legend:
